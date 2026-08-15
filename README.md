@@ -14,3 +14,7 @@ https://github.com/user-attachments/assets/e0c2416d-3e18-4870-945e-46dd83ba9c86
 
 
 A reverse port to TempleOS would be relatively easy to achieve if you look at Zeal OS's conversionscripts and do things backwards and simple comment out network and audio function calls.
+
+
+A big thanks to https://github.com/andrei-drexler/ironwail 
+Although I am not directly using any code from ironwail, seeing how to implement things was of huge support and it saved me a lot of time and headache.
